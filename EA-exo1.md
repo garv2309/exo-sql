@@ -1,3 +1,5 @@
+## DEA
+
 ```plantuml
 @startuml
 skinparam classIconStyle true
@@ -34,4 +36,21 @@ Utilisateur "1" -- "0..*" Commentaire : publie >
 Article "0..1" -- "0..*" Commentaire : reçoit >
 Commentaire "0..*" -- "0..1" Commentaire : répond à >
 @enduml
+```
+
+## Modele Physique
+
+```plantuml
+@startuml
+!define TABLE(name,desc) class name as "desc" << (T,#FFAAAA) >>
+!define PK(x) <u>x</u>
+!define FK(x) <i>x</i>
+
+skinparam classIconStyle false
+hide empty methods
+hide empty fields
+
+Table(UTILISATEUR, "utilisateur") {
+    *(PK(pseudonyme) : VARCHAR (255)
+}
 ```
